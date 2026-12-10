@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Maham ✨</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+ --pink:#ff6fae;
+ --rose:#d94e83;
+ --gold:#e8bd78;
+ --dark:#281321;
+ --light:#fff0f6;
+}
+html{scroll-behavior:smooth}
+body{
+ font-family:'Poppins',sans-serif;
+ background:radial-gradient(ellipse at top,#54263f 0%,#24121f 48%,#130c16 100%);
+ color:#fff;
+ overflow-x:hidden;
+ min-height:100vh;
+}
+body:before{
+ content:"";
+ position:fixed;inset:0;pointer-events:none;z-index:-1;
+ background:
+ radial-gradient(circle at 15% 20%,#ff6fae22,transparent 30%),
+ radial-gradient(circle at 85% 70%,#e8bd7820,transparent 32%);
+}
+#particles,.float-layer{
+ position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0;
+}
+.spark{
+ position:absolute;width:3px;height:3px;border-radius:50%;
+ background:#ffe3f0;box-shadow:0 0 12px #ff9fc9;
+ animation:twinkle 3s infinite ease-in-out;
+}
+@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:1;transform:scale(1.5)}}
+.floating{
+ position:absolute;bottom:-60px;
+ animation:floatUp linear infinite;
+ opacity:.7;
+ filter:drop-shadow(0 0 8px #ff70a8);
+}
+@keyframes floatUp{
+ 0%{transform:translateY(0) rotate(0deg);opacity:0}
+ 15%{opacity:.8}
+ 100%{transform:translateY(-115vh) rotate(360deg);opacity:0}
+}
+main{position:relative;z-index:2}
+section{
+ width:min(900px,92%);
+ margin:35px auto;
+ padding:35px 25px;
+ border:1px solid #f6b6d544;
+ border-radius:28px;
+ background:linear-gradient(145deg,#ffffff12,#ffffff05);
+ box-shadow:0 20px 70px #0005,inset 0 1px #ffffff16;
+ backdrop-filter:blur(15px);
+ text-align:center;
+}
+.hero{
+ min-height:100vh;display:flex;flex-direction:column;
+ justify-content:center;align-items:center;
+ padding:50px 20px;
+}
+.eyebrow{
+ color:#f4c5d8;letter-spacing:5px;font-size:11px;
+ text-transform:uppercase;margin-bottom:22px;
+}
+.hero h1{
+ font-family:'Dancing Script',cursive;
+ font-size:clamp(65px,13vw,120px);
+ line-height:1.1;
+ color:#ffd4e5;
+ text-shadow:0 0 20px #ff70ad,0 0 55px #ff4c9b88;
+}
+.hero .sub{
+ margin-top:15px;color:#f6d9e5;
+ letter-spacing:3px;font-size:13px;
+}
+.date-pill{
+ margin:27px 0;padding:11px 24px;
+ border:1px solid #e8bd78aa;border-radius:50px;
+ color:#f7d9a8;letter-spacing:2px;font-size:12px;
+ background:#e8bd7810;
+}
+.hero-note{
+ max-width:470px;color:#e9cbd8;
+ font-size:13px;line-height:2;margin:10px auto 25px;
+}
+button{
+ border:0;cursor:pointer;font-family:inherit;
+ color:#39192a;font-weight:600;
+ padding:14px 29px;border-radius:50px;
+ background:linear-gradient(120deg,#ffe1ec,#e8bd78,#ffb6d0);
+ box-shadow:0 8px 28px #ff6fae44;
+ transition:.3s;
+}
+button:hover{transform:translateY(-4px);box-shadow:0 12px 35px #ff6fae77}
+.small-title{
+ color:#e8bd78;letter-spacing:4px;
+ font-size:11px;text-transform:uppercase;margin-bottom:13px;
+}
+h2{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(27px,6vw,40px);
+ color:#ffe0ed;margin-bottom:18px;
+}
+.section-text{color:#e8ccd9;line-height:2;font-size:14px}
+.cake-area{padding:35px 0 15px}
+.cake{
+ width:190px;height:150px;position:relative;margin:40px auto 15px;
+}
+.cake-base{
+ position:absolute;bottom:0;left:10px;width:170px;height:75px;
+ border-radius:12px 12px 18px 18px;
+ background:linear-gradient(90deg,#c94c82,#ff9fc6,#c94c82);
+ box-shadow:0 12px 25px #0005;
+}
+.cake-base:before{
+ content:"";position:absolute;top:0;left:0;width:100%;height:17px;
+ background:#ffe1ec;border-radius:50%;
+}
+.cake-top{
+ position:absolute;bottom:70px;left:25px;width:140px;height:45px;
+ border-radius:50% 50% 10px 10px;
+ background:linear-gradient(90deg,#ffb5d1,#fff0f6,#ffb5d1);
+}
+.icing{
+ position:absolute;bottom:65px;left:25px;width:140px;height:25px;
+ background:#fff0f6;border-radius:50%;
+}
+.drip{
+ position:absolute;top:12px;width:12px;height:22px;
+ background:#fff0f6;border-radius:0 0 10px 10px;
+}
+.drip:nth-child(1){left:25px}
+.drip:nth-child(2){left:65px;height:28px}
+.drip:nth-child(3){left:105px;height:19px}
+.candle{
+ position:absolute;bottom:105px;left:88px;width:12px;height:43px;
+ background:repeating-linear-gradient(45deg,#fff 0 5px,#f78bb8 5px 10px);
+ border-radius:4px;
+}
+.flame{
+ position:absolute;bottom:146px;left:85px;width:18px;height:25px;
+ background:radial-gradient(ellipse at 50% 70%,#fff7bb 0 15%,#ffbd50 35%,#ff6b35 70%,transparent 72%);
+ border-radius:50% 50% 45% 45%;
+ transform-origin:bottom;animation:flicker .18s infinite alternate;
+ filter:drop-shadow(0 0 12px #ffb34f);
+}
+@keyframes flicker{
+ from{transform:rotate(-5deg) scale(.92)}
+ to{transform:rotate(5deg) scale(1.08)}
+}
+.cake-caption{color:#f5c6d8;font-family:'Dancing Script';font-size:24px}
+.letter{
+ text-align:left;max-width:680px;margin:25px auto 0;
+ padding:27px;border:1px solid #e8bd7855;
+ border-radius:20px;background:#ffffff09;
+ color:#f4dce7;line-height:2.15;font-size:14px;
+}
+.letter .greeting{
+ font-family:'Dancing Script';font-size:30px;
+ color:#ffd3e4;margin-bottom:15px;
+}
+.letter p{margin-bottom:14px}
+.wish-highlight{
+ color:#ffe0a9;font-weight:500;
+}
+.cards{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:15px;margin-top:28px;
+}
+.wish-card{
+ padding:23px 15px;border:1px solid #f6b6d544;
+ border-radius:20px;background:linear-gradient(145deg,#ff9fc61b,#e8bd780b);
+ transition:.4s;
+}
+.wish-card:hover{transform:translateY(-6px);background:#ff9fc626}
+.wish-card .emoji{font-size:30px;margin-bottom:10px}
+.wish-card h3{font-family:'Playfair Display';color:#ffdae8;margin-bottom:8px}
+.wish-card p{font-size:12px;color:#e8cbd8;line-height:1.8}
+.quote{
+ font-family:'Dancing Script',cursive;
+ font-size:clamp(27px,6vw,42px);
+ color:#ffd7e7;line-height:1.5;
+ margin:20px auto;max-width:650px;
+}
+.final-card{
+ padding:35px 22px;
+ border:1px solid #e8bd7877;border-radius:25px;
+ background:linear-gradient(145deg,#ff8fbd20,#e8bd7812);
+}
+.final-card h2{font-family:'Dancing Script';font-size:42px}
+.hidden-message{
+ display:none;margin-top:25px;
+ color:#ffe0ec;line-height:2;font-size:15px;
+ animation:appear .8s ease;
+}
+@keyframes appear{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+footer{
+ text-align:center;padding:40px 15px 55px;
+ color:#d9b8c8;font-size:12px;line-height:2;
+}
+footer span{color:#ffd2e5}
+@media(max-width:600px){
+ section{padding:30px 18px;margin:23px auto}
+ .cards{grid-template-columns:1fr}
+ .letter{padding:20px;font-size:13px}
+ .hero .sub{letter-spacing:2px}
+}
+</style>
+</head>
+
+<body>
+<div id="particles"></div>
+<div class="float-layer" id="floatLayer"></div>
+
+<main>
+<section class="hero" style="width:100%;margin:0;border:0;border-radius:0;background:transparent;box-shadow:none">
+ <div class="eyebrow">A special day • A special person</div>
+ <h1>Happy Birthday<br>Maham</h1>
+ <div class="sub">A LITTLE CELEBRATION FOR YOU</div>
+ <div class="date-pill">✦ 10 DECEMBER 2009 ✦</div>
+ <p class="hero-note">
+  Some days are more special than others,
+  and today is one of those beautiful days.
+  This little surprise is made just for you.
+ </p>
+ <button onclick="document.getElementById('celebration').scrollIntoView({behavior:'smooth'})">
+  Open Your Surprise ✨
+ </button>
+</section>
+
+<section id="celebration">
+ <div class="small-title">A sweet little celebration</div>
+ <h2>Make A Wish, Maham! 🎂</h2>
+ <p class="section-text">
+  Today deserves a little extra sparkle, a little extra happiness,
+  and a whole lot of beautiful memories.
+ </p>
+ <div class="cake-area">
+  <div class="cake">
+   <div class="cake-base"></div>
+   <div class="cake-top"></div>
+   <div class="icing">
+    <div class="drip"></div><div class="drip"></div><div class="drip"></div>
+   </div>
+   <div class="candle"></div>
+   <div class="flame"></div>
+  </div>
+  <div class="cake-caption">A cake full of wishes ♡</div>
+ </div>
+ <button onclick="blowCandle(this)">Blow The Candle 🕯️</button>
+ <p id="candleText" class="section-text" style="margin-top:17px"></p>
+</section>
+
+<section>
+ <div class="small-title">A little birthday letter</div>
+ <h2>For You, Maham 🌷</h2>
+ <div class="letter">
+  <div class="greeting">Dear Maham,</div>
+  <p>
+   finally!! it's your <span class="wish-highlight">"پسندیدہ مرد"</span>
+   happiest birthday...!!
+  </p>
+  <p>🌷✨💐</p>
+  <p>
+   Allah Meri is piyari SI jaan ko hamesha khush rkhe,
+   sehat our lmbi zindagi ata frmae, har buri nzr se bchae
+   our apki h achi Dua qabool kre.
+  </p>
+  <p>
+   apki zindagi me kbhi kisi cheez ki kmi na ho,
+   hr Naya saal Apke liye pehle se zada khubsorat ho
+   or apki hr birthday or Apke chehre ki smile aur bhi zada bright ho !!
+  </p>
+  <p>🌷✨💐💗💋💞</p>
+  <p>
+   May Allah fill your life with peace, happiness,
+   countless blessings and beautiful moments.
+   Keep smiling and keep shining!
+  </p>
+  <p style="text-align:right;font-family:'Dancing Script';font-size:27px;color:#f7c8dc">
+   With warm wishes ♡
+  </p>
+ </div>
+</section>
+
+<section>
+ <div class="small-title">Little wishes for your new year</div>
+ <h2>May Your Days Be Beautiful</h2>
+ <p class="section-text">A few wishes that deserve to follow you every day.</p>
+ <div class="cards">
+  <div class="wish-card">
+   <div class="emoji">🌸</div>
+   <h3>Endless Happiness</h3>
+   <p>May your days be filled with smiles, laughter and countless reasons to be happy.</p>
+  </div>
+  <div class="wish-card">
+   <div class="emoji">🤍</div>
+   <h3>Good Health</h3>
+   <p>May Allah bless you with good health, peace and a long, beautiful life.</p>
+  </div>
+  <div class="wish-card">
+   <div class="emoji">✨</div>
+   <h3>Bright Future</h3>
+   <p>May every new year bring new opportunities and beautiful achievements.</p>
+  </div>
+  <div class="wish-card">
+   <div class="emoji">💐</div>
+   <h3>Accepted Duas</h3>
+   <p>May all your good duas be accepted and your heart find everything it hopes for.</p>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="small-title">A thought for your special day</div>
+ <div class="quote">
+  "May your smile always shine brighter than all the stars in the sky." ✨
+ </div>
+ <p class="section-text">
+  Keep making beautiful memories, keep believing in yourself,
+  and never stop spreading your lovely light.
+ </p>
+</section>
+
+<section>
+ <div class="small-title">One last little surprise</div>
+ <div class="final-card">
+  <h2>Just For Maham 💗</h2>
+  <p class="section-text">
+   There's one more little message waiting for you.
+   Tap below to reveal it!
+  </p>
+  <br>
+  <button onclick="revealMessage()">Reveal My Message 💌</button>
+  <div class="hidden-message" id="secret">
+   <h2 style="font-family:'Dancing Script';font-size:38px">Happy Birthday, Maham!</h2>
+   May Allah always protect you, bless your life with endless happiness,
+   and make every coming year more beautiful than the last.
+   <br><br>
+   Keep smiling, keep shining, and enjoy your special day! 🌷✨
+   <br><br>
+   <span style="color:#e8bd78;font-size:20px">— Talha ♡</span>
+  </div>
+ </div>
+</section>
+
+<footer>
+ Made with <span>♡</span> and lots of birthday wishes
+ <br>
+ A little surprise from <span>Talha</span> for <span>Maham</span>
+ <br>
+ <span>Happy Birthday • 10 December</span>
+</footer>
+</main>
+
+<script>
+const particleBox=document.getElementById('particles');
+const floatLayer=document.getElementById('floatLayer');
+
+for(let i=0;i<65;i++){
+ const s=document.createElement('div');
+ s.className='spark';
+ s.style.left=Math.random()*100+'%';
+ s.style.top=Math.random()*100+'%';
+ s.style.animationDelay=Math.random()*4+'s';
+ s.style.animationDuration=(2+Math.random()*4)+'s';
+ particleBox.appendChild(s);
+}
+
+const symbols=['♡','♥','✦','🌸','💗','✨','🌷'];
+function createFloat(){
+ const el=document.createElement('div');
+ el.className='floating';
+ el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+ el.style.left=Math.random()*100+'%';
+ el.style.fontSize=(13+Math.random()*22)+'px';
+ el.style.animationDuration=(8+Math.random()*10)+'s';
+ floatLayer.appendChild(el);
+ setTimeout(()=>el.remove(),19000);
+}
+setInterval(createFloat,650);
+
+function blowCandle(btn){
+ document.querySelector('.flame').style.display='none';
+ document.getElementById('candleText').textContent=
+ 'Your wish is on its way to the universe! ✨';
+ btn.textContent='Wish Made! 💗';
+ btn.disabled=true;
+ confetti();
+}
+
+function revealMessage(){
+ const msg=document.getElementById('secret');
+ msg.style.display='block';
+ confetti();
+}
+
+function confetti(){
+ const colors=['#ff9fc6','#e8bd78','#fff0f6','#ff6fae'];
+ for(let i=0;i<65;i++){
+  const p=document.createElement('div');
+  p.style.position='fixed';
+  p.style.left=Math.random()*100+'vw';
+  p.style.top='-15px';
+  p.style.width=(5+Math.random()*7)+'px';
+  p.style.height=(7+Math.random()*9)+'px';
+  p.style.background=colors[Math.floor(Math.random()*colors.length)];
+  p.style.borderRadius='3px';
+  p.style.zIndex='99';
+  p.style.pointerEvents='none';
+  document.body.appendChild(p);
+  const duration=2000+Math.random()*2000;
+  const x=(Math.random()-.5)*250;
+  const rotation=Math.random()*720;
+  p.animate([
+   {transform:'translate(0,0) rotate(0)',opacity:1},
+   {transform:`translate(${x}px,100vh) rotate(${rotation}deg)`,opacity:0}
+  ],{duration:duration,easing:'ease-out'});
+  setTimeout(()=>p.remove(),duration);
+ }
+}
+</script>
+</body>
+   </html>
